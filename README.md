@@ -37,8 +37,7 @@ It was built for **CS-3105 Machine Learning Lab · Lab 06 (Multiple Linear Regre
 
 ## 🌐 Live Demo
 
-> 👉 **[Open the app](https://pakistan-used-car-price-predictor-hpjttj36vrxxkxw5bsbgvj
-.streamlit.app)** 
+> 👉 **[Open the app](https://pakistan-used-car-price-predictor-hpjttj36vrxxkxw5bsbgvj.streamlit.app/)** 
 
 ---
 
