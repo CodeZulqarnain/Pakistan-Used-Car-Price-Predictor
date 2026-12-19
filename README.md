@@ -37,7 +37,8 @@ It was built for **CS-3105 Machine Learning Lab · Lab 06 (Multiple Linear Regre
 
 ## 🌐 Live Demo
 
-> 👉 **[Open the app](https://YOUR-APP-NAME.streamlit.app)** *(replace this link with your Streamlit URL after deploying)*
+> 👉 **[Open the app](https://pakistan-used-car-price-predictor-hpjttj36vrxxkxw5bsbgvj
+.streamlit.app)** 
 
 ---
 
@@ -191,7 +192,7 @@ Open **http://localhost:8501** in your browser.
 
 ## 👤 Author
 
-**CodeZulqarnain** · [GitHub](https://github.com/CodeZulqarnain)
+**ZULQARNAIN MOHI UD DIN | CodeZulqarnain** · [GitHub](https://github.com/CodeZulqarnain)
 CS-3105 Machine Learning Lab · Lab Instructor: Engr. Muhammad Awais
 
 <div align="center">
